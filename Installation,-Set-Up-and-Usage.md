@@ -1,4 +1,4 @@
-# INSTALLATION
+# ✴️ INSTALLATION
 
 1. Go to __Releases__ page and download the latest version  
 <code>🔵 MaiYome-{version}-win32-x64.7z</code>  
@@ -7,7 +7,7 @@
 2. Extract the .7z file to the target folder you chosen
 3. Start __MaiYome.exe__
 
-# SETTING UP
+# ✴️ SETTING UP
 
 4. After __MaiYome.exe__ starts, it will generate the default __userdata__, this __userdata__ includes :  
 <code>🔵 main.db</code> | The SQLite Database for the App containing metadata, tag, path, etc.  
@@ -19,7 +19,7 @@
 5. After initialization, you can start importing your image for tagging
 
 
-# IMPORTING
+# ✴️ IMPORTING
 
 6. Press <code>Import Selection</code> or <code>Import ALL</code>  
 <code>🔵 Import Selection</code> | This will Import "ALL IMAGES" inside a Folder ( if there is a subfolder inside that, it won't be indexed ).  
@@ -31,7 +31,7 @@
 <code>➡️</code> | After data is inputted, a thumbnails will be generated based on the RAW images from the original PATH and will be saved in <code>userdata/.thumbnails/</code> folder
 8. And You're Done Importing
 
-# CREATING TAG
+# ✴️ CREATING TAG
 
 9. Before you start Tagging an image, You need to input the tag first, by opening the __TAG Manager__ on the Menu in the Title Bar
 10. in the currently loaded <code>default.json</code>, add your custom tag.  
@@ -44,7 +44,7 @@
 <code>🔵 TAG File</code> | other than <code>default.json</code>, you can create other tag list to separate one tag with other tag file, like : <code>anime.json</code> or something
 11. After you input all the tags, now let's start taggin'
 
-# TAGGING
+# ✴️ TAGGING
 
 12. in Home Page, you can select your Image and start Tagging by inputting __Tag Name__ inside <code>Apply Tag</code> input box, then :  
 <code>🔵 Reapply Tag</code> | This will reset the selected TAG List and will be replaced with the current tag in the input box.  
@@ -52,27 +52,27 @@
 <code>🔴 Remove Tag</code> | This will remove tag of the selected items based on tag listed inside the input box.  
 <code>🔴 Reset Tag</code> | This will reset currently selected item's tag
 
-# TAG FILTER
+# ✴️ TAG FILTER
 
 13. There are 2 input box for filtering, and those are : 
 <code>🔵 SEARCH Tag</code> | Input the name of tag inside this input box to search all items containing TAG listed here, but you also can search <code>file name</code> or <code>md5</code> directly in here buy typing <code>name:{val}</code> or <code>md5:{val}</code>.  
 <code>🔴 RESTRICT Tag</code> | Input list of tag you don't want to see in the items generated
 
-# FINGERPRINTING & DUPLICATES
+# ✴️ FINGERPRINTING & DUPLICATES
 
 14. in the Title Bar Menu, there are 2 buttons, with this function :
 <code>🔵 GENERATE Fingerprint & Duplicates</code> | This will generate a fingerprint based on the image visual and will be saved in the warnings data and will mark a <code>DUPLICATE</code> if there is a duplicates.  
 <code>🔵 RESET Fingerprint & Duplicates</code> | This will reset entire data's fingerprint and duplicates
 
-# IMAGE VIEWER
+# ✴️ IMAGE VIEWER
 
 15. Built-in Image Viewer is available by double clicking the items, and using Escape button the close the Viewer
 
-# COMPARE / IMAGE COMPARATOR
+# ✴️ COMPARE / IMAGE COMPARATOR
 
 16. If you select 2 Items using CTRL + {left click} / Shift + {left click}, and press <code>Compare</code>, it will show Image Comparator, and you can see the image differences using that
 
-# TAG EXPORT
+# ✴️ TAG EXPORT
 
 17. There are options to Backup / Export your Tag, these are the options:  
 <code>🔵 Backup Database</code> | This will backup your .db (SQlite database) to <code>userdata/backup_db/</code>  
@@ -81,13 +81,13 @@
 <code>🟠 Export RAW to File / Selection</code> | This will EXPORT RAW Tag ( with a header ) directly to a file using ExifTool.  
 <code>⚠️</code> | For note, 4 buttons for Export to File is disabled using .CSS, you can enable it through DevTools, this is not recommended because this will change image file's MD5
 
-# ENTRY or DATA DELETION
+# ✴️ ENTRY or DATA DELETION
 
 18. When you Select Item/Image, for example if there is a Duplicate or Image you don't want, you can delete those items with :  
 <code>🔵 Remove Entry</code> | This will only remove entry from the SQLite Database / App.  
 <code>🔵 Remove File</code> | This will remove both File into Recyle Bin and it's entry from the SQLite Database/App  
 
-# OTHER FUNCTION
+# ✴️ OTHER FUNCTION
 
 19. Verify Image Existence
 - This will check whether the real file of the item is exist or not, if not it will flags it as <code>⚠️ File Missing</code> and will be greyed out.
@@ -99,7 +99,7 @@
 <code>🔵 NO TAG</code> | This will show all items with no tags.  
 
 -----
-# ABOUT THE DATA
+# ✴️ ABOUT THE DATA
 <code>userdata/config/user_config.json</code> - Json File for Configuration
 ```
 {
